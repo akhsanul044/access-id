@@ -1,0 +1,13 @@
+node_modules
+.next
+.env
+.env.local
+backend/uploads/generated-cards/*
+backend/uploads/qr-codes/generated/*
+!backend/uploads/**/.gitkeep
+*.tsbuildinfo
+next-env.d.ts
+.env.bak
+.env.local.bak
+.env.*.local
+.cache/

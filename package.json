@@ -1,0 +1,46 @@
+{
+  "name": "zorcaa-access-id",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:migrate": "node scripts/migrate.mjs",
+    "seed:admin": "node scripts/seed-admin.mjs",
+    "doctor": "node scripts/check.mjs",
+    "find:host": "node scripts/find-host.mjs",
+    "test": "node --test --test-concurrency=1 tests/e2e.test.mjs tests/camera.test.mjs tests/update.test.mjs",
+    "update:from": "node scripts/update-into.mjs"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/inter": "^5.3.1",
+    "@napi-rs/canvas": "^1.2.1",
+    "@supabase/supabase-js": "^2.120.0",
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.3.1",
+    "jsqr": "^1.4.0",
+    "next": "^16.5.1",
+    "pdf-lib": "^1.17.1",
+    "pg": "^8.23.1",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.3.0",
+    "pngjs": "^7.0.0",
+    "typescript": "^5.9.3"
+  }
+}
